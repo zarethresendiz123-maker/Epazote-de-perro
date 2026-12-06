@@ -4,62 +4,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Epazote de Perro</title>
+<title>Epazote de perro</title>
 
 <style>
-* {
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f1f7ed;
+    background: #eef5e9;
     color: #263b2b;
     line-height: 1.7;
 }
 
 header {
-    background: linear-gradient(135deg, #164b2b, #5d994f);
+    background: linear-gradient(135deg,#174b2c,#75a85b);
     color: white;
     text-align: center;
-    padding: 55px 20px;
+    padding: 45px 15px;
 }
 
-header h1 {
-    font-size: 42px;
-    margin-bottom: 5px;
-}
-
-header p {
-    font-size: 18px;
-}
+header h1 { font-size: 40px; }
 
 nav {
-    background: #214e32;
+    background: #245638;
     padding: 15px;
     text-align: center;
-    position: sticky;
-    top: 0;
-    z-index: 10;
 }
 
 nav a {
     color: white;
     text-decoration: none;
     margin: 8px;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #c8efad;
+    display: inline-block;
 }
 
 main {
-    max-width: 1100px;
+    max-width: 1050px;
     margin: auto;
-    padding: 25px;
+    padding: 20px;
 }
 
 section {
@@ -67,35 +48,31 @@ section {
     padding: 25px;
     margin: 25px 0;
     border-radius: 15px;
-    box-shadow: 0 3px 12px #00000012;
+    box-shadow: 0 3px 12px #0002;
 }
 
 h2 {
     color: #28643b;
-    border-bottom: 3px solid #9cc78b;
+    border-bottom: 3px solid #a5c993;
     padding-bottom: 8px;
 }
 
-h3 {
-    color: #477b4b;
-}
+h3 { color: #477b4b; }
 
 img {
     width: 100%;
-    max-height: 370px;
+    max-height: 350px;
     object-fit: cover;
     border-radius: 12px;
-    margin: 12px 0;
+    margin-top: 12px;
 }
 
-figure {
-    margin: 15px 0;
-}
+figure { margin: 15px 0; }
 
 figcaption {
     text-align: center;
     font-size: 13px;
-    color: #637366;
+    color: #647365;
 }
 
 table {
@@ -104,9 +81,9 @@ table {
     margin: 20px 0;
 }
 
-th, td {
-    border: 1px solid #c9d9c5;
-    padding: 12px;
+th,td {
+    border: 1px solid #c8d9c2;
+    padding: 11px;
     text-align: left;
 }
 
@@ -115,45 +92,35 @@ th {
     color: #245331;
 }
 
-tr:nth-child(even) {
-    background: #f4f8f1;
-}
+tr:nth-child(even) { background: #f3f8f0; }
 
 .destacado {
     background: #e7f2e2;
-    border-left: 5px solid #5a9b50;
+    border-left: 5px solid #60994f;
     padding: 15px;
-    border-radius: 8px;
     margin: 15px 0;
 }
 
 .galeria {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
     gap: 15px;
 }
 
-.galeria img {
-    height: 220px;
-}
+.galeria img { height: 220px; }
 
 footer {
-    background: #164b2b;
+    background: #174b2c;
     color: white;
     text-align: center;
     padding: 25px;
 }
 
+a { color: #347044; }
+
 @media(max-width:600px) {
-    header h1 {
-        font-size: 30px;
-    }
-    nav a {
-        display: inline-block;
-    }
-    main {
-        padding: 12px;
-    }
+    header h1 { font-size: 29px; }
+    main { padding: 10px; }
 }
 </style>
 </head>
@@ -161,65 +128,74 @@ footer {
 <body>
 
 <header>
-    <h1>EPAZOTE DE PERRO</h1>
-    <p>Conocimiento, características e importancia de una planta medicinal mexicana</p>
-    <p><i>Chenopodium graveolens</i></p>
+<h1>EPAZOTE DE PERRO</h1>
+<p>Conocimiento, características e importancia de una planta medicinal mexicana</p>
+<p><i>Chenopodium graveolens</i></p>
 </header>
 
 <nav>
-    <a href="#descripcion">Descripción</a>
-    <a href="#clasificacion">Clasificación</a>
-    <a href="#caracteristicas">Características</a>
-    <a href="#flores">Flores</a>
-    <a href="#habitat">Hábitat</a>
-    <a href="#usos">Usos</a>
-    <a href="#conservacion">Conservación</a>
+<a href="#descripcion">Descripción</a>
+<a href="#clasificacion">Clasificación</a>
+<a href="#caracteristicas">Características</a>
+<a href="#flores">Flores</a>
+<a href="#habitat">Hábitat</a>
+<a href="#composicion">Composición</a>
+<a href="#usos">Usos</a>
+<a href="#importancia">Importancia</a>
+<a href="#conservacion">Conservación</a>
 </nav>
 
 <main>
+
+<!-- 1. DESCRIPCIÓN -->
 
 <section id="descripcion">
 <h2>1. Descripción general</h2>
 
 <figure>
-<img src="https://enciclovida.mx/assets/plantas/chenopodium-graveolens.jpg"
-alt="Epazote de perro">
-<figcaption>Referencia botánica del epazote de perro.</figcaption>
+<img src="https://plantid.com.mx/uploads/plants/Dysphania%20graveolens%201.jpeg"
+alt="Planta de epazote de perro en floración">
+<figcaption>Epazote de perro, ejemplar en floración.</figcaption>
 </figure>
 
 <p>
-El epazote de perro es una planta herbácea originaria de México,
-conocida por su olor característico y por sus usos dentro de la
-medicina tradicional. También recibe nombres como epazote de
-zorrillo, epazote morado y hierba de perro.
+El epazote de perro es una planta herbácea nativa de México,
+conocida por su olor característico y por sus usos dentro
+de la medicina tradicional. También recibe nombres como
+epazote de zorrillo, epazote morado y hierba de perro.
 </p>
 
 <p>
-Es una especie que forma parte de los conocimientos tradicionales
-de diferentes comunidades mexicanas, donde se reconoce por sus
-características físicas y su aprovechamiento popular.
+Es una especie que forma parte de los conocimientos
+tradicionales de diferentes comunidades mexicanas.
+Su estudio permite conocer sus características botánicas,
+sus flores y su importancia cultural.
 </p>
 
 <div class="destacado">
 <strong>Nombre científico:</strong> Chenopodium graveolens.
 <br>
 <strong>Origen:</strong> México.
+<br>
+<strong>Familia:</strong> Amaranthaceae.
 </div>
 </section>
+
+<!-- 2. CLASIFICACIÓN -->
 
 <section id="clasificacion">
 <h2>2. Clasificación botánica</h2>
 
 <figure>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Chenopodium_graveolens.jpg/640px-Chenopodium_graveolens.jpg"
-alt="Ejemplar de Chenopodium graveolens">
-<figcaption>Ejemplar de referencia de la especie.</figcaption>
+<img src="https://tropical.theferns.info/plantimages/sized/b/f/bfb2553f4439ad64dcd47c51c648a7c79b826de0_400px.jpg"
+alt="Ejemplar botánico de Chenopodium graveolens">
+<figcaption>Ejemplar botánico de la especie.</figcaption>
 </figure>
 
 <p>
 La clasificación botánica permite identificar científicamente
-la planta y diferenciarla de otras especies que reciben nombres
-comunes similares.
+una planta y diferenciarla de otras especies con nombres
+comunes parecidos.
 </p>
 
 <table>
@@ -234,182 +210,191 @@ comunes similares.
 </table>
 </section>
 
+<!-- 3. CARACTERÍSTICAS -->
+
 <section id="caracteristicas">
 <h2>3. Características físicas</h2>
 
 <figure>
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Chenopodium_graveolens.jpg"
-alt="Características del epazote de perro">
-<figcaption>Aspecto general de la planta.</figcaption>
+<img src="https://plantid.com.mx/uploads/plants/Dysphania%20graveolens%201.jpeg"
+alt="Hojas y tallos del epazote de perro">
+<figcaption>Hojas, tallos y estructura de la planta.</figcaption>
 </figure>
 
 <p>
-El epazote de perro presenta características que permiten
-reconocerlo entre otras plantas silvestres. Su altura puede
-variar dependiendo de las condiciones ambientales.
+El epazote de perro es una planta herbácea que puede
+alcanzar aproximadamente un metro de altura. Su tallo
+puede ser simple o ramificado y presentar tonalidades
+verdes o rojizas.
 </p>
 
 <table>
 <tr><th>Parte</th><th>Descripción</th></tr>
-<tr><td>Tallo</td><td>Puede ser simple o ramificado, de color verde o rojizo.</td></tr>
-<tr><td>Hojas</td><td>Son alargadas u ovaladas, con bordes irregulares.</td></tr>
-<tr><td>Flores</td><td>Son pequeñas, numerosas y de tonalidad verdosa.</td></tr>
-<tr><td>Frutos</td><td>Son pequeños y contienen semillas.</td></tr>
-<tr><td>Olor</td><td>Presenta un aroma fuerte y característico.</td></tr>
+<tr><td>Tallo</td><td>Liso, puede ser ramificado y presentar tonos rojizos.</td></tr>
+<tr><td>Hojas</td><td>Alargadas, con bordes irregulares y apariencia lobulada.</td></tr>
+<tr><td>Flores</td><td>Pequeñas, numerosas y de color verde.</td></tr>
+<tr><td>Frutos</td><td>Pequeños y numerosos.</td></tr>
+<tr><td>Semillas</td><td>Pequeñas y de color café oscuro.</td></tr>
+<tr><td>Olor</td><td>Fuerte y característico.</td></tr>
 </table>
 </section>
+
+<!-- 4. FLORES -->
 
 <section id="flores">
 <h2>4. Las flores del epazote de perro</h2>
 
 <figure>
-<img src="https://www.uv.mx/met/files/2019/10/maricarmen_hernandez_suarez.pdf"
-alt="Referencia botánica de epazote de perro y sus flores">
-<figcaption>Referencia documental de la especie.</figcaption>
+<img src="https://tropical.theferns.info/plantimages/sized/b/f/bfb2553f4439ad64dcd47c51c648a7c79b826de0_400px.jpg"
+alt="Flores verdes del epazote de perro">
+<figcaption>Detalle de las agrupaciones florales.</figcaption>
 </figure>
 
 <p>
-Las flores del epazote de perro son pequeñas y de color verde.
-Se presentan en grupos numerosos distribuidos a lo largo de
-las ramas, formando agrupaciones florales.
+Las flores del epazote de perro son pequeñas y de tonalidad
+verdosa. Se presentan en grupos numerosos distribuidos
+a lo largo de las ramas de la planta.
 </p>
 
 <p>
-Su tamaño reducido hace que puedan pasar desapercibidas.
-Sin embargo, son importantes para el proceso reproductivo
-de la planta, ya que participan en la formación de frutos
-y semillas.
+Aunque su tamaño es reducido, tienen una función importante
+en el desarrollo y reproducción de la especie, debido a que
+participan en la formación de frutos y semillas.
 </p>
 
-<div class="destacado">
-<strong>Importancia de las flores:</strong>
-Las flores intervienen en la reproducción de la especie
-y permiten la formación de semillas que contribuyen
-a su propagación.
-</div>
+<h3>Funciones principales de las flores</h3>
 
-<h3>Funciones principales</h3>
 <ul>
 <li>Participan en la reproducción vegetal.</li>
 <li>Intervienen en la formación de semillas.</li>
-<li>Contribuyen a la continuidad de la especie.</li>
-<li>Son una característica importante para su identificación.</li>
+<li>Contribuyen a la propagación de la especie.</li>
+<li>Son importantes para su identificación botánica.</li>
 </ul>
+
+<div class="destacado">
+<strong>Importancia para la investigación:</strong>
+Las flores son la parte de interés de este proyecto.
+Su estudio puede ayudar a identificar los compuestos
+químicos presentes en ellas mediante análisis de laboratorio.
+</div>
 </section>
+
+<!-- 5. HÁBITAT -->
 
 <section id="habitat">
 <h2>5. Hábitat y distribución</h2>
 
 <figure>
-<img src="https://enciclovida.mx/especies/169046-chenopodium-graveolens"
-alt="Hábitat del epazote de perro">
-<figcaption>Información de distribución de la especie.</figcaption>
+<img src="https://tropical.theferns.info/plantimages/sized/b/f/bfb2553f4439ad64dcd47c51c648a7c79b826de0_400px.jpg"
+alt="Epazote de perro creciendo en su entorno">
+<figcaption>Ejemplar de epazote de perro en un entorno natural.</figcaption>
 </figure>
 
 <p>
-El epazote de perro es una planta nativa de México.
-Puede encontrarse en ambientes naturales y terrenos
-donde crece vegetación silvestre.
-</p>
-
-<p>
-Se desarrolla en diferentes condiciones ambientales,
-por lo que su presencia puede variar según la región,
-el clima, la humedad y las características del suelo.
+Esta planta es nativa de México y se desarrolla en distintos
+ambientes naturales. Puede encontrarse en pastizales,
+matorrales, terrenos abiertos y espacios con vegetación
+silvestre.
 </p>
 
 <h3>Factores que favorecen su crecimiento</h3>
+
 <ul>
 <li>Disponibilidad de luz solar.</li>
 <li>Condiciones adecuadas de humedad.</li>
-<li>Presencia de suelo favorable.</li>
+<li>Suelos con características favorables.</li>
 <li>Espacios donde pueda desarrollarse la vegetación.</li>
 </ul>
 </section>
+
+<!-- 6. COMPOSICIÓN QUÍMICA -->
 
 <section id="composicion">
 <h2>6. Composición química y principios activos</h2>
 
 <figure>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Chenopodium_graveolens.jpg/640px-Chenopodium_graveolens.jpg"
-alt="Planta epazote de perro">
-<figcaption>Materia vegetal utilizada en estudios botánicos.</figcaption>
+<img src="https://plantid.com.mx/uploads/plants/Dysphania%20graveolens%201.jpeg"
+alt="Muestra vegetal de epazote de perro">
+<figcaption>Material vegetal para su estudio científico.</figcaption>
 </figure>
 
 <p>
-Las plantas contienen diferentes sustancias naturales que
-participan en sus funciones biológicas, como el crecimiento,
-la defensa y la reproducción.
+Las plantas contienen diferentes sustancias químicas
+naturales que participan en sus funciones biológicas.
+Algunas pueden presentar propiedades de interés para
+la investigación científica.
 </p>
 
 <p>
 En el caso del epazote de perro, es importante estudiar
 su composición química para identificar los compuestos
-presentes en sus distintas partes, especialmente en las
-flores.
+presentes en sus diferentes estructuras vegetales,
+especialmente en las flores.
 </p>
 
-<p>
-La identificación de principios activos requiere análisis
-de laboratorio. No debe suponerse que todas las sustancias
-presentes en otras especies de epazote también se encuentran
-en esta planta.
-</p>
+<table>
+<tr><th>Aspecto de estudio</th><th>Objetivo</th></tr>
+<tr><td>Compuestos naturales</td><td>Identificar las sustancias presentes.</td></tr>
+<tr><td>Extractos vegetales</td><td>Analizar muestras mediante procedimientos de laboratorio.</td></tr>
+<tr><td>Flores</td><td>Investigar su composición química particular.</td></tr>
+<tr><td>Principios activos</td><td>Determinar cuáles están presentes y evaluar sus propiedades.</td></tr>
+</table>
 
 <div class="destacado">
-<strong>Para esta investigación:</strong>
-Se propone estudiar las flores como material vegetal
-de interés, sin atribuirles principios activos que
-todavía no hayan sido comprobados experimentalmente.
+La presencia de principios activos específicos en las flores
+debe comprobarse mediante estudios científicos. No deben
+atribuirse automáticamente sustancias de otras especies.
 </div>
 </section>
+
+<!-- 7. USOS MEDICINALES -->
 
 <section id="usos">
 <h2>7. Usos medicinales tradicionales</h2>
 
 <figure>
-<img src="https://www.uv.mx/met/files/2019/10/maricarmen_hernandez_suarez.pdf"
-alt="Referencia de planta medicinal tradicional">
-<figcaption>Documentación etnobotánica de plantas medicinales.</figcaption>
+<img src="https://tropical.theferns.info/plantimages/sized/b/f/bfb2553f4439ad64dcd47c51c648a7c79b826de0_400px.jpg"
+alt="Epazote de perro como planta medicinal tradicional">
+<figcaption>Planta de interés en la medicina tradicional.</figcaption>
 </figure>
 
 <p>
-En distintas comunidades mexicanas, el epazote de perro
-forma parte de la medicina tradicional. Se ha registrado
-su uso popular para molestias estomacales, retortijones
-e inflamación abdominal. También existen registros de
-su empleo tradicional para problemas respiratorios.
+El epazote de perro forma parte de la medicina tradicional
+de distintas comunidades mexicanas. Se han documentado
+usos populares relacionados con molestias estomacales,
+retortijones e inflamación abdominal.
 </p>
 
 <p>
-Estos usos corresponden al conocimiento popular y no
-significan que su eficacia o seguridad estén demostradas
-clínicamente.
+También se han registrado usos tradicionales para la tos
+y el resfriado.
 </p>
 
 <table>
-<tr><th>Uso tradicional registrado</th><th>Finalidad popular</th></tr>
-<tr><td>Molestias estomacales</td><td>Alivio de malestares digestivos.</td></tr>
-<tr><td>Retortijones</td><td>Atención tradicional de cólicos.</td></tr>
-<tr><td>Inflamación abdominal</td><td>Uso popular para molestias del vientre.</td></tr>
+<tr><th>Uso tradicional</th><th>Finalidad popular</th></tr>
+<tr><td>Molestias estomacales</td><td>Atención de malestares digestivos.</td></tr>
+<tr><td>Retortijones</td><td>Uso popular para cólicos.</td></tr>
+<tr><td>Inflamación abdominal</td><td>Atención tradicional de molestias del vientre.</td></tr>
 <tr><td>Tos y resfriado</td><td>Uso tradicional respiratorio.</td></tr>
 </table>
 
 <p>
-<strong>Nota:</strong> No se recomienda preparar ni consumir
-remedios con esta planta sin orientación de un profesional
-de la salud, especialmente porque su seguridad y dosis
-no están establecidas.
+Estos usos corresponden a conocimientos tradicionales
+y no constituyen una demostración de eficacia clínica
+ni de seguridad. No se recomienda consumir preparados
+caseros de esta planta.
 </p>
 </section>
+
+<!-- 8. IMPORTANCIA CULTURAL -->
 
 <section id="importancia">
 <h2>8. Importancia cultural y medicinal</h2>
 
 <figure>
-<img src="https://www.gob.mx/cms/uploads/attachment/file/568378/guia-ilustrada-de-plantas-medicinales-valle-de-mexico-inpi.pdf"
-alt="Guía de plantas medicinales mexicanas">
-<figcaption>Guía de plantas medicinales del Valle de México.</figcaption>
+<img src="https://plantid.com.mx/uploads/plants/Dysphania%20graveolens%201.jpeg"
+alt="Epazote de perro y su importancia cultural">
+<figcaption>Ejemplar de una planta medicinal tradicional.</figcaption>
 </figure>
 
 <p>
@@ -420,52 +405,57 @@ características y usos tradicionales.
 </p>
 
 <p>
-El epazote de perro representa un ejemplo de esta relación
-entre las comunidades y la naturaleza. Su estudio permite
-reconocer el valor de los conocimientos tradicionales
-y la importancia de documentarlos.
+El epazote de perro es un ejemplo de la relación entre
+las comunidades y la naturaleza. Su estudio permite
+reconocer el valor de los conocimientos transmitidos
+por las personas mayores.
 </p>
 </section>
+
+<!-- 9. PROBLEMÁTICA -->
 
 <section id="problematica">
 <h2>9. Problemática: pérdida del conocimiento tradicional</h2>
 
 <figure>
-<img src="https://enciclovida.mx/especies/169046-chenopodium-graveolens"
+<img src="https://tropical.theferns.info/plantimages/sized/b/f/bfb2553f4439ad64dcd47c51c648a7c79b826de0_400px.jpg"
 alt="Epazote de perro">
 <figcaption>Especie vegetal de importancia etnobotánica.</figcaption>
 </figure>
 
 <p>
-Actualmente, algunos conocimientos relacionados con las
-plantas medicinales se están perdiendo debido a la falta
-de transmisión entre generaciones, los cambios en las
-costumbres y el poco interés por documentar las prácticas
-tradicionales.
+Uno de los problemas actuales es la pérdida de conocimientos
+relacionados con las plantas medicinales. Esto ocurre
+debido a la falta de transmisión de información entre
+generaciones y al poco interés por documentar las
+prácticas tradicionales.
 </p>
 
-<p>
-Esta situación puede provocar que las nuevas generaciones
-desconozcan los nombres, características e importancia
-de especies como el epazote de perro.
-</p>
+<h3>Principales consecuencias</h3>
 
-<h3>Consecuencias</h3>
 <ul>
 <li>Pérdida de conocimientos de las personas mayores.</li>
 <li>Desconocimiento de las plantas de la región.</li>
-<li>Menor documentación de los usos tradicionales.</li>
+<li>Menor documentación de sus usos tradicionales.</li>
 <li>Falta de interés por conservar la biodiversidad.</li>
 </ul>
+
+<p>
+Por ello, es importante realizar investigaciones y
+actividades educativas que permitan conservar esta
+información.
+</p>
 </section>
+
+<!-- 10. CONSERVACIÓN -->
 
 <section id="conservacion">
 <h2>10. Conservación y aprovechamiento responsable</h2>
 
 <figure>
-<img src="https://enciclovida.mx/especies/169046-chenopodium-graveolens"
-alt="Epazote de perro en la naturaleza">
-<figcaption>Importancia de conservar las especies vegetales.</figcaption>
+<img src="https://plantid.com.mx/uploads/plants/Dysphania%20graveolens%201.jpeg"
+alt="Epazote de perro en crecimiento">
+<figcaption>Epazote de perro en etapa de floración.</figcaption>
 </figure>
 
 <p>
@@ -473,67 +463,80 @@ La conservación del epazote de perro requiere reconocer
 su importancia dentro de la biodiversidad mexicana.
 Es necesario evitar la extracción indiscriminada,
 proteger los espacios naturales y fomentar investigaciones
-que permitan conocer mejor sus características.
+sobre sus características.
 </p>
 
-<p>
-También es importante compartir información confiable
-sobre esta especie para evitar confusiones con otras
-plantas que reciben nombres comunes similares.
-</p>
+<h3>Acciones para su conservación</h3>
 
-<div class="destacado">
-<strong>Conservar una planta también significa conservar
-los conocimientos culturales que existen alrededor de ella.</strong>
-</div>
+<ul>
+<li>Proteger los espacios donde crece naturalmente.</li>
+<li>Evitar la recolección excesiva.</li>
+<li>Documentar sus características botánicas.</li>
+<li>Compartir información científica y tradicional.</li>
+<li>Promover el cuidado de las plantas nativas.</li>
+</ul>
 </section>
+
+<!-- 11. CONCLUSIÓN -->
 
 <section id="conclusion">
 <h2>11. Conclusión</h2>
 
+<figure>
+<img src="https://tropical.theferns.info/plantimages/sized/b/f/bfb2553f4439ad64dcd47c51c648a7c79b826de0_400px.jpg"
+alt="Epazote de perro en floración">
+<figcaption>Epazote de perro, especie de interés botánico.</figcaption>
+</figure>
+
 <p>
 El epazote de perro es una especie vegetal nativa de México
 que posee importancia botánica, cultural y etnobotánica.
-Sus características físicas, sus pequeñas flores verdes
-y sus usos tradicionales lo convierten en una planta
-interesante para su investigación.
+Sus características físicas, sus flores verdes y sus usos
+tradicionales lo convierten en una planta interesante
+para su investigación.
 </p>
 
 <p>
 Estudiar esta especie permite ampliar el conocimiento
-sobre la biodiversidad mexicana, reconocer el valor de
-la medicina tradicional y promover la conservación
+sobre la biodiversidad mexicana, reconocer el valor
+de la medicina tradicional y promover la conservación
 de los recursos naturales.
 </p>
 
 <p>
-Es fundamental continuar investigando su composición
+Es importante continuar investigando su composición
 química, especialmente la de sus flores, para obtener
 información científica confiable.
 </p>
 </section>
 
+<!-- 12. FUENTES -->
+
 <section id="fuentes">
 <h2>12. Fuentes de consulta</h2>
+
 <ul>
 <li>
 <a href="https://www.gob.mx/cms/uploads/attachment/file/568378/guia-ilustrada-de-plantas-medicinales-valle-de-mexico-inpi.pdf">
 INPI. Guía ilustrada de plantas medicinales del Valle de México.
 </a>
 </li>
+
 <li>
 <a href="https://enciclovida.mx/especies/169046-chenopodium-graveolens">
-CONABIO. Enciclovida: Chenopodium graveolens.
+CONABIO. Enciclovida.
 </a>
 </li>
+
 <li>
-<a href="https://www.uv.mx/met/files/2019/10/maricarmen_hernandez_suarez.pdf">
-Universidad Veracruzana. Flora medicinal totonaca.
+<a href="https://plantid.com.mx/planta/dysphania-graveolens">
+Plantid. Dysphania graveolens.
 </a>
 </li>
+
 <li>
-<a href="https://mpns.science.kew.org/">
-Royal Botanic Gardens, Kew. Medicinal Plant Names Services.
+<a href="https://tropical.theferns.info/viewtropical.php?id=Chenopodium+graveolens">
+Useful Tropical Plants. Chenopodium graveolens.
 </a>
 </li>
 </ul>
@@ -549,3 +552,7 @@ Royal Botanic Gardens, Kew. Medicinal Plant Names Services.
 
 </body>
 </html>
+
+
+
+    
